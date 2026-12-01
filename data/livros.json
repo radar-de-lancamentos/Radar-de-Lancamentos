@@ -1,5 +1,489 @@
 [
  {
+  "url": "https://editoraunesp.com.br/catalogo/9786557113912,um-ensaio-sobre-a-verdade",
+  "titulo": "Um ensaio sobre a verdade",
+  "autores": "",
+  "editora": "Editora Unesp",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "http://editoraunesp.com.br/catalogo/9786557113912,um-ensaio-sobre-a-verdade/capa",
+  "data_lancamento": null,
+  "fonte": "Editora Unesp",
+  "areas": [
+   "Outras humanidades"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://editoraunesp.com.br/catalogo/9786557113455,winesburg-ohio",
+  "titulo": "Winesburg, Ohio",
+  "autores": "",
+  "editora": "Editora Unesp",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "http://editoraunesp.com.br/catalogo/9786557113455,winesburg-ohio/capa",
+  "data_lancamento": null,
+  "fonte": "Editora Unesp",
+  "areas": [
+   "Outras humanidades"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://morula.com.br/produto/cuicas2/",
+  "titulo": "Cuícas Imortais Vol. 2",
+  "autores": "",
+  "editora": "Mórula",
+  "descricao": "J. Muniz Jr. e Paulinho Bicolor Coordenação editorial: Vitor Castro Edição: Marilia Pereira Revisão: Leonardo Cunha Consultor de conteúdo: Eduardo Pontin Dimensões: 14x21cm Páginas: 212 ISBN: 978-65-6128-173-7",
+  "categorias": [
+   "CRÔNICAS",
+   "CUÍCAS IMORTAIS",
+   "MÚSICA",
+   "MÚSICA POPULAR"
+  ],
+  "imagem": "https://morula.com.br/wp-content/uploads/2026/11/CuicasImortais_VOL2_WEB_18NOV2026-1_page-0001.jpg",
+  "data_lancamento": null,
+  "fonte": "Mórula",
+  "areas": [
+   "Outras humanidades"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://pedroejoaoeditores.com.br/produto/uma-teoria-critica-para-o-seculo-xxi-textos-traduzidos/",
+  "titulo": "Uma teoria crítica para o século XXI: textos traduzidos",
+  "autores": "",
+  "editora": "Pedro & João",
+  "descricao": "Balancear rigor e felicidade, duas coisas fundamentais para o ensaio segundo Adorno, foi um dos principais objetivos na organização deste livro. Apesar de se tratarem de textos já publicados anteriormente (em língua inglesa), algo os une de maneira interessante e produtiva, como em uma constelação benjaminiana. DOI: 10.51795/9786526533796",
+  "categorias": [
+   "Crítica literária",
+   "Literatura"
+  ],
+  "imagem": "https://pedroejoao-media.s3.sa-east-1.amazonaws.com/wp-content/uploads/2026/11/Capa-Vinicius-Prusch.png",
+  "data_lancamento": null,
+  "fonte": "Pedro & João",
+  "areas": [
+   "Filosofia",
+   "História"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://pedroejoaoeditores.com.br/produto/pos-graduacao-e-educacao-basica-historia-politica-e-contato-linguistico/",
+  "titulo": "Pós-graduação e Educação básica: História, política e contato linguístico",
+  "autores": "",
+  "editora": "Pedro & João",
+  "descricao": "A coletânea “Pós-graduação e Educação básica: História, política e contato linguístico” é resultado de diferentes experiências de investigação no campo dos estudos da linguagem oriundas do XVI Seminário dos Alunos do Programa de Pós-Graduação em Estudos de Linguagem (SAPPIL-Linguagem) e do VII Seminário de Egressos do Programa de Estudos de Linguagem (SEPEL Posling) da Universidade Federal Fluminense, realizados em 2025 com o tema “Pós-graduação e Educação básica: interlocuções no campo dos Estudos de Linguagem”. A obra reúne trabalhos que transitam pela história das ideias linguísticas,…",
+  "categorias": [
+   "Educação",
+   "Estudos da linguagem",
+   "Linguística"
+  ],
+  "imagem": "https://pedroejoao-media.s3.sa-east-1.amazonaws.com/wp-content/uploads/2026/11/Capa_PhellipeMarcel21.jpg",
+  "data_lancamento": null,
+  "fonte": "Pedro & João",
+  "areas": [
+   "Política",
+   "História"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://pedroejoaoeditores.com.br/produto/educacao-tecnologias-e-sociedade-perspectivas-criticas-sobre-curriculo-docencia-e-inclusao/",
+  "titulo": "Educação, tecnologias e Sociedade: perspectivas críticas sobre currículo, docência e inclusão",
+  "autores": "",
+  "editora": "Pedro & João",
+  "descricao": "Esta obra nasceu do desejo e da visão de Stella Maria Peixoto de Azevedo Pedrosa. Como uma de suas idealizadoras, Stella participou ativamente da concepção inicial deste projeto. Seu adeus precoce, antes da conclusão e publicação do livro, não interrompeu essa trajetória. Pelo contrário: uniu as demais organizadoras no compromisso de dar continuidade ao legado que ela ajudou a construir. Que estas páginas mantenham viva sua presença, sua dedicação e seu compromisso com a educação e com a produção do conhecimento. À memória de Stella, idealizadora desta obra, nossa gratidão e nosso…",
+  "categorias": [
+   "Ciência social",
+   "Educação",
+   "Formação de professores",
+   "Tecnologia"
+  ],
+  "imagem": "https://pedroejoao-media.s3.sa-east-1.amazonaws.com/wp-content/uploads/2026/11/capa-sonia_page-0001.jpg",
+  "data_lancamento": null,
+  "fonte": "Pedro & João",
+  "areas": [
+   "Sociologia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://lavrapalavra.com/produto/olhando-torto-uma-introducao-a-jacques-lacan-atraves-da-cultura-popular-por-slavoj-zizek/",
+  "titulo": "Olhando torto: uma introdução a Jacques Lacan através da cultura popular",
+  "autores": "Slavoj Žižek",
+  "editora": "Lavrapalavra",
+  "descricao": "[ENVIOS DA FEIRA DO LIVRO A PARTIR DE 14/12] \"Olhando Torto não é apenas uma introdução a Jacques Lacan. É talvez a melhor introdução à psicanálise dialética, uma obra magistral na psicanálise lacaniana. É um exercício sobre Lacan, de um ponto de vista lacaniano.",
+  "categorias": [],
+  "imagem": "https://media.lavrapalavra.com/2024-10-Free_Book_Mockup_2-png.webp",
+  "data_lancamento": null,
+  "fonte": "Lavrapalavra",
+  "areas": [
+   "Psicanálise",
+   "Filosofia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://lavrapalavra.com/produto/historia_da_arte_e_luta_de_classes/",
+  "titulo": "História da arte e luta de classes",
+  "autores": "Nicos Hadjinicolaou",
+  "editora": "Lavrapalavra",
+  "descricao": "[ENVIOS DA FEIRA DO LIVRO A PARTIR DE 14/12] Nicos Hadjinicolaou é um historiador marxista da arte e da ideologia visual.",
+  "categorias": [],
+  "imagem": "https://media.lavrapalavra.com/2024-07-MOCK-UP-jpg.webp",
+  "data_lancamento": null,
+  "fonte": "Lavrapalavra",
+  "areas": [
+   "História",
+   "Política"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/manual-de-direito-processual-civil-volume-unico-2026-neves",
+  "titulo": "Manual de Direito Processual Civil - Volume Único (2026)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Manual de Direito Processual Civil - Volume Único (2026), Manual completo e atualizado pela jurisprudência dos Tribunais Superiores., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS5079-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/manual-de-direito-empresarial-volume-unico-2026-cruz",
+  "titulo": "Manual de Direito Empresarial - Volume Único (2026)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Manual de Direito Empresarial - Volume Único (2026), Manual completo e atualizado pela jurisprudência dos Tribunais Superiores., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS5193-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/planner-do-concurseiro-juspodivm-2027",
+  "titulo": "Planner do Concurseiro",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Planner do Concurseiro - Juspodivm (2027), Leve, compacto e com espiral para facilitar ainda mais o seu dia a dia!, EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS6066-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/advogando-no-inss-do-pedido-ao-deferimento-do-beneficio-2027",
+  "titulo": "Advogando no INSS - do Pedido ao Deferimento do Benefício (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Advogando no INSS - do Pedido ao Deferimento do Benefício (2027), EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS5765-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/teoria-geral-do-processo-2026-dinamarco",
+  "titulo": "Teoria Geral do Processo (2026)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Teoria Geral do Processo (2026), Clássico do processo civil brasileiro, atualizado conforme a evolução do Direito Processual., COEDICAO MALHEIROS",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/M/JMA0182-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/manual-de-direito-das-familias-2027-maria-berenice",
+  "titulo": "Manual de Direito das Famílias (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Manual de Direito das Famílias (2027), Doutrina e jurisprudência sobre a pluralidade das famílias, os vínculos afetivos e as transformações do Direito, EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS5904-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/direito-da-saude-e-direito-medico-saude-suplementar-e-sus-2027-sobral-andrade-santos-carmo",
+  "titulo": "Direito da Saúde e Direito Médico - Saúde Suplementar e SUS - Prática De Direito Do Consumidor Vol. 3 (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Direito da Saúde e Direito Médico - Saúde Suplementar e SUS - Prática De Direito Do Consumidor Vol. 3 (2027), Análise integrada do Direito Médico e da Saúde, com enfoque prático na defesa de pacientes, profissionais, operadoras e Estado., EDITORA JUSPODI",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS5927-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito",
+   "Política"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/manual-de-gestao-publica-contemporanea-2027-pereira",
+  "titulo": "Manual de Gestão Pública Contemporânea (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Manual de Gestão Pública Contemporânea (2027), Gestão pública estratégica com foco em governança e eficiência., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS6147-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/da-promessa-humanocentrica-a-exaustao-digital-2027-souza",
+  "titulo": "Da Promessa Humanocêntrica À Exaustão Digital - Riscos Psicossociais E Tutela Preventiva Da Saúde Mental Do Trabalhador Na Sociedade 5.0 (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Da Promessa Humanocêntrica À Exaustão Digital - Riscos Psicossociais E Tutela Preventiva Da Saúde Mental Do Trabalhador Na Sociedade 5.0 (2027), EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS6141-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Sociologia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/ciencia-politica-fundamentos-instituicoes-e-o-brasil-contemporaneo-2027-maciel",
+  "titulo": "Ciência Política",
+  "autores": "Fundamentos, Instituições E O Brasil Contemporâneo (2027)",
+  "editora": "JusPodivm",
+  "descricao": "Ciência Política - Fundamentos, Instituições E O Brasil Contemporâneo (2027), Conteúdo organizado e atualizado para concursos, com fundamentos teóricos, instituições políticas e análise do Estado brasileiro., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS6083-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Política"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorathoth.com.br/produto/ebook/alem-do-fair-play-autorregulacao-esportiva-e-promocao-de-equilibrio-competitivo/2141",
+  "titulo": "Além do Fair Play: Autorregulação Esportiva e Promoção de Equilíbrio Competitivo",
+  "autores": "",
+  "editora": "Thoth",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Thoth",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorathoth.com.br/produto/ebook/mercado-de-carbono-no-brasil-lei-n-1504224-comentada/2142",
+  "titulo": "Mercado de Carbono no Brasil: Lei n. 15.042/24 Comentada",
+  "autores": "",
+  "editora": "Thoth",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Thoth",
+  "areas": [
+   "Direito",
+   "Economia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.grupogen.com.br/livro-manual-de-direito-ambiental-14-edicao-2027-terence-trennepohl-saraiva-jur-9786551773020",
+  "titulo": "Manual de Direito Ambiental - 14ª Edição 2027",
+  "autores": "",
+  "editora": "Grupo GEN",
+  "descricao": "Esta obra oferece os instrumentos necessários para compreender a legislação, interpretar a jurisprudência e enfrentar com segurança os desafios do Direito Ambiental contemporâneo. Recomendada para graduação e pós-graduação.",
+  "categorias": [],
+  "imagem": "https://www.grupogen.com.br/media/catalog/product/9/7/9786551773020.11.png?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=&canvas=:",
+  "data_lancamento": null,
+  "fonte": "Grupo GEN (Forense, Atlas, Método e outros)",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.grupogen.com.br/livro-curso-de-direito-civil-brasileiro-vol-7-41-edicao-2027-maria-helena-diniz-saraiva-jur-9786551773211",
+  "titulo": "Curso de Direito Civil Brasileiro - Vol.7 - 41ª Edição 2027",
+  "autores": "",
+  "editora": "Grupo GEN",
+  "descricao": "O volume 7 abrange desde os princípios básicos até os principais pressupostos da Responsabilidade Civil, fixando seus aspectos mais interessantes e buscando uma sistematização jurídica do tema, em consonância com as atuais transformações sociais.",
+  "categorias": [],
+  "imagem": "https://www.grupogen.com.br/media/catalog/product/9/7/9786551773211.9.png?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=&canvas=:",
+  "data_lancamento": null,
+  "fonte": "Grupo GEN (Forense, Atlas, Método e outros)",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.livrariart.com.br/processo-tecnologico-tributario-1a-edicao-9786526034804/p",
+  "titulo": "E-Book - Processo Tecnológico Tributário - 1ª Edição",
+  "autores": "Daniel de Paiva Gomes, Eduardo de Paiva Gomes, Paulo Cesar Conrado",
+  "editora": "Revista dos Tribunais",
+  "descricao": "Esta obra apresenta uma abordagem inovadora sobre o processo judicial tributário eletrônico, indo além da simples digitalização de autos e plataformas de peticionamento. Ao compreender a tecnologia como um conjunto organizado de conhecimentos, técnicas, métodos e instrumentos voltados à solução de problemas, o livro reposiciona o processo tributário como uma verdadeira tecnologia institucional: um mecanismo capaz de transformar normas abstratas em decisões concretas, previsíveis e executáveis. Destinada a advogados, magistrados, procuradores, auditores, gestores públicos, pesquisadores e…",
+  "categorias": [
+   "Livros Digitais/Mini Books",
+   "Livros Digitais"
+  ],
+  "imagem": "https://thomsonreuters.vteximg.com.br/arquivos/ids/171283/12059_mockup_ipad 750x750.webp?v=639301761277070000",
+  "data_lancamento": "2026-10-20",
+  "fonte": "Revista dos Tribunais (Thomson Reuters)",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.livrariart.com.br/criterios-interpretativos-dos-precedentes-do-stf-diante-da-reforma-tributaria-do-consumo-1a-edicao-9786526034538/p",
+  "titulo": "E-Book - Critérios Interpretativos Dos Precedentes Do Stf Diante Da Reforma Tributária Do Consumo - 1ª Edição",
+  "autores": "Fernanda Donnabella Camano",
+  "editora": "Revista dos Tribunais",
+  "descricao": "Esta obra oferece uma análise indispensável para profissionais que precisam compreender os efeitos da Reforma Tributária sobre o vasto patrimônio de decisões já formado pelo Supremo Tribunal Federal — a mais alta Corte do Poder Judiciário brasileiro. Com base na Emenda Constitucional 132/2023, norma que redesenhou a tributação sobre o consumo, e na Lei Complementar 214/2025, responsável por regulamentar parte relevante desse novo modelo, o livro investiga de forma criteriosa como os precedentes tributários podem orientar a interpretação e a solução de controvérsias futuras. É uma leitura…",
+  "categorias": [
+   "Livros Digitais/Mini Books",
+   "Livros Digitais"
+  ],
+  "imagem": "https://thomsonreuters.vteximg.com.br/arquivos/ids/171281/12058_mockup_ipad 750x750.webp?v=639301760267300000",
+  "data_lancamento": "2026-10-20",
+  "fonte": "Revista dos Tribunais (Thomson Reuters)",
+  "areas": [
+   "Direito",
+   "Política"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.livrariart.com.br/a-necessidade-de-cooperacao-hermeneutica-no-iva-dual-brasileiro-1a-edicao-9786526034545/p",
+  "titulo": "E-Book - A Necessidade De Cooperação Hermenêutica No Iva-Dual Brasileiro - 1ª Edição",
+  "autores": "Carlos Eduardo Makoul Gasperin e Juliana Furtado Costa Araujo",
+  "editora": "Revista dos Tribunais",
+  "descricao": "A Necessidade de Cooperação Hermenêutica no IVA-Dual Brasileiro é um minibook indispensável para profissionais do Direito, especialistas tributários, gestores públicos e estudiosos interessados nos impactos práticos da Emenda Constitucional nº 132/2023. A obra examina, com abordagem objetiva e atual, os desafios interpretativos da reforma da tributação sobre o consumo e do chamado Imposto sobre Valor Agregado dual — modelo composto pelo Imposto sobre Bens e Serviços (IBS), de competência compartilhada entre estados e municípios, e pela Contribuição sobre Bens e Serviços (CBS), de competência…",
+  "categorias": [
+   "Livros Digitais/Mini Books",
+   "Livros Digitais"
+  ],
+  "imagem": "https://thomsonreuters.vteximg.com.br/arquivos/ids/171279/12057_mockup_ipad 750x750.webp?v=639301756941870000",
+  "data_lancamento": "2026-10-20",
+  "fonte": "Revista dos Tribunais (Thomson Reuters)",
+  "areas": [
+   "Direito",
+   "Economia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-11-30",
+  "enviado_em": null
+ },
+ {
   "url": "https://www.grupoautentica.com.br/produto/fundamentos-da-clinica-psicanalitica-641",
   "titulo": "Fundamentos da clínica psicanalítica",
   "autores": "",
