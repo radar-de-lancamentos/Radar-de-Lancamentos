@@ -1,5 +1,352 @@
 [
  {
+  "url": "https://morula.com.br/produto/psicologia-favelada/",
+  "titulo": "Psicologia favelada",
+  "autores": "",
+  "editora": "Mórula",
+  "descricao": "Brochura Revisão: Marília Gonçalves Assessoria Acadêmica: Nathália Nascimento Páginas: 252 Dimensões: 140 x 210 x 13mm ISBN: 978-85-65679-86-2",
+  "categorias": [
+   "FAVELA",
+   "PSICOLOGIA"
+  ],
+  "imagem": "https://morula.com.br/wp-content/uploads/2019/08/PsciologiaFavelada_Capa.png",
+  "data_lancamento": null,
+  "fonte": "Mórula",
+  "areas": [
+   "Outras humanidades"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://sobinfluencia.com/produtos/conversa-com-julie-ackermann-hyperpop-livro-9okod/",
+  "titulo": "Conversa com Julie Ackermann (Hyperpop) + Livro",
+  "autores": "",
+  "editora": "Sobinfluência",
+  "descricao": "CONVERSA + LIVRONo dia 03 de dezembro, quinta-feira, às 18 horas, teremos uma conversa com Julie Ackermann, agora do livro Hyperpop, com mediação da jornalis...",
+  "categorias": [],
+  "imagem": "https://acdn-us.mitiendanube.com/stores/005/082/534/products/julie1-750c7830800afbd50a17960666745255-480-0.webp",
+  "data_lancamento": null,
+  "fonte": "Sobinfluência",
+  "areas": [
+   "Outras humanidades"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://sobinfluencia.com/produtos/conversa-com-julie-ackermann-hyperpop-4k1k6/",
+  "titulo": "Conversa com Julie Ackermann (Hyperpop)",
+  "autores": "",
+  "editora": "Sobinfluência",
+  "descricao": "CONVERSANo dia 03 de dezembro, quinta-feira, às 18 horas, teremos uma conversa com Julie Ackermann, agora do livro Hyperpop, com mediação da jornalista Isabe...",
+  "categorias": [],
+  "imagem": "https://acdn-us.mitiendanube.com/stores/005/082/534/products/julie2-dd7f962520b2ab702617960666421951-480-0.webp",
+  "data_lancamento": null,
+  "fonte": "Sobinfluência",
+  "areas": [
+   "Outras humanidades"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editoracontracorrente.com.br/produtos/a-cronica-da-cancao",
+  "titulo": "A crônica da canção",
+  "autores": "Paquito",
+  "editora": "Contracorrente",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "https://cdn.prod.website-files.com/64bae8d1148d38db889cb75a/6b082e82be60a67bc1c03ba6_cr%C3%B4nica%20da%20can%C3%A7%C3%A3o%20busca.png",
+  "data_lancamento": null,
+  "fonte": "Contracorrente",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editoracontracorrente.com.br/produtos/selvagens-e-cidadaos",
+  "titulo": "Selvagens e Cidadãos: como a indigeneidade molda o Estado",
+  "autores": "Manuela Lavinas Picq e Andrew Canessa",
+  "editora": "Contracorrente",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "https://cdn.prod.website-files.com/64bae8d1148d38db889cb75a/6b04a8856fd53f38727949b2_Selvagens%20e%20Cidad%C3%A3os%20busca.png",
+  "data_lancamento": null,
+  "fonte": "Contracorrente",
+  "areas": [
+   "Política"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/leis-penais-especiais-volume-unico-2026-habib",
+  "titulo": "Leis Penais Especiais - Volume Único (2026)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Leis Penais Especiais - Volume Único (2026), Visão completa das leis penais especiais, com doutrina e jurisprudência atualizadas., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS5462-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/manual-da-prova-discursiva-para-carreiras-juridicas-2027-lima",
+  "titulo": "Manual Da Prova Discursiva Para Carreiras Jurídicas - Técnicas de redação, gramática aplicada e questões resolvidas e comentadas (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Manual Da Prova Discursiva Para Carreiras Jurídicas - Técnicas de redação, gramática aplicada e questões resolvidas e comentadas (2027), EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS5847-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/curso-de-direito-do-trabalho-2025-godinho",
+  "titulo": "Curso de Direito do Trabalho (2025) - Brochura",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Curso de Direito do Trabalho (2025) - Brochura, Obra clássica e referência aos operadores do Direito Trabalhista, EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS5715-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito",
+   "Sociologia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/por-que-tenho-medo-dos-juizes-2027-grau",
+  "titulo": "Por Que Tenho Medo Dos Juízes - (A Interpretação/Aplicação Do Direito E Os Princípios) (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Por Que Tenho Medo Dos Juízes - (A Interpretação/Aplicação Do Direito E Os Princípios) (2027), Nova edição ampliada, com reflexões sobre temas atuais., COEDICAO MALHEIROS",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/M/JMA0194-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/codigo-de-processo-civil-comentado-2026-neves",
+  "titulo": "Código de Processo Civil Comentado (2026)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Código de Processo Civil Comentado (2026), CPC comentado artigo por artigo, com jurisprudência dos Tribunais Superiores., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS5078-LADO_2.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorathoth.com.br/produto/ebook/a-relevancia-da-questao-federal-no-recurso-especial-e-o-acesso-a-justica-no-stj/2028",
+  "titulo": "A Relevância da Questão Federal no Recurso Especial e o Acesso à Justiça no STJ",
+  "autores": "",
+  "editora": "Thoth",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Thoth",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorathoth.com.br/produto/ebook/cidades-inteligentes-e-protecao-de-dados-pessoais-privacidade-vigilancia-e-regulacao-no-espaco-urbano-digital/2147",
+  "titulo": "Cidades Inteligentes e Proteção de Dados Pessoais: Privacidade, Vigilância e Regulação no Espaço Urbano Digital",
+  "autores": "",
+  "editora": "Thoth",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Thoth",
+  "areas": [
+   "Sociologia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorathoth.com.br/produto/ebook/desenho-industrial-o-exame-que-falta/2148",
+  "titulo": "Desenho Industrial: O Exame que Falta",
+  "autores": "",
+  "editora": "Thoth",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Thoth",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorathoth.com.br/produto/ebook/educacao-a-distancia-no-ensino-superior-brasileiro-marco-regulatorio-gestao-academica-e-pratica-institucional/2143",
+  "titulo": "Educação a Distância no Ensino Superior Brasileiro: Marco Regulatório, Gestão Acadêmica e Prática Institucional",
+  "autores": "",
+  "editora": "Thoth",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Thoth",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorathoth.com.br/produto/ebook/quem-lucra-com-o-seu-desejo-pornografia-algoritmos-e-a-mercantilizacao-do-desejo-sexual/2144",
+  "titulo": "Quem Lucra com o Seu Desejo? Pornografia, Algoritmos e a Mercantilização do Desejo Sexual",
+  "autores": "",
+  "editora": "Thoth",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Thoth",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorathoth.com.br/produto/ebook/um-contador-de-historias-a-vida-do-medico-dr-aldo-jose-dellore/2145",
+  "titulo": "Um Contador de Histórias: A Vida do Médico dr. Aldo José Dellore",
+  "autores": "",
+  "editora": "Thoth",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Thoth",
+  "areas": [
+   "História"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://negocios.forumconhecimento.com.br/produto/internet-das-coisas-153401",
+  "titulo": "INTERNET DAS COISAS",
+  "autores": "",
+  "editora": "Fórum",
+  "descricao": "A internet das coisas (IoT) já faz parte da atuação estatal. Sensores, dispositivos conectados e sistemas capazes de monitorar ambientes, produzir dados e influenciar decisões em tempo real integram, muitas vezes de forma silenciosa, o funcionamento cotidiano da Administração Pública. Ainda assim, essa transformação costuma ser tratada apenas como modernização tecnológica, quando, na verdade, altera o modo como o poder é exercido, controlado e responsabilizado.Este livro nasce justamente dessa inquietação. Parte da premissa de que a IoT não pode ser reduzida à condição de ferramenta, porque…",
+  "categorias": [],
+  "imagem": "https://editoraforum.fbitsstatic.net/img/p/internet-das-coisas-153401/340319-1.jpg?w=545&h=800&v=202612011010",
+  "data_lancamento": null,
+  "fonte": "Fórum",
+  "areas": [
+   "Política"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://negocios.forumconhecimento.com.br/produto/ld-justica-automatizada-e-direito-ao-ressarcimento-por-uma-teoria-da-responsabilidade-civil-para-danos-decorrentes-153402",
+  "titulo": "LD - JUSTICA AUTOMATIZADA E DIREITO AO RESSARCIMENTO POR UMA TEORIA DA RESPONSABILIDADE CIVIL PARA DANOS DECORRENTES",
+  "autores": "",
+  "editora": "Fórum",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "https://editoraforum.fbitsstatic.net/img/p/ld-justica-automatizada-e-direito-ao-ressarcimento-por-uma-teoria-da-responsabilidade-civil-para-danos-decorrentes-153402/340320-1.jpg?w=545&h=800&v=202612011744",
+  "data_lancamento": null,
+  "fonte": "Fórum",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
+  "url": "https://negocios.forumconhecimento.com.br/produto/novas-questoes-do-setor-eletrico-153400",
+  "titulo": "NOVAS QUESTÕES DO SETOR ELÉTRICO",
+  "autores": "",
+  "editora": "Fórum",
+  "descricao": "A Lei nº 15.269/2025 reorganizou o setor elétrico brasileiro. Promoveu a abertura integral do mercado livre, instituiu o marco legal do armazenamento, alterou as regras de autoprodução, disciplinou a contratação de reserva de capacidade e o tratamento do curtailment e redistribuiu os encargos setoriais. Essas soluções deslocaram posições consolidadas ao longo de décadas. Parte relevante delas depende de regulamentação da ANEEL e do Ministério de Minas e Energia.Outros eventos e movimentos recentes também vêm modificando dinâmicas do setor elétrico, como a intensificação da atuação do Tribunal…",
+  "categorias": [],
+  "imagem": "https://editoraforum.fbitsstatic.net/img/p/novas-questoes-do-setor-eletrico-153400/340318-1.jpg?w=545&h=800&v=202611301437",
+  "data_lancamento": null,
+  "fonte": "Fórum",
+  "areas": [
+   "Direito",
+   "Economia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-02",
+  "enviado_em": null
+ },
+ {
   "url": "https://editoraunesp.com.br/catalogo/9786557113912,um-ensaio-sobre-a-verdade",
   "titulo": "Um ensaio sobre a verdade",
   "autores": "",
