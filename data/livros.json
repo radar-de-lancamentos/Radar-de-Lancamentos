@@ -1,5 +1,253 @@
 [
  {
+  "url": "https://www.livrariavozes.com.br/-prevenda-humano-demasiadohumanovol-i8532676952/p",
+  "titulo": "Humano, demasiado humano Vol. I",
+  "autores": "Friedrich Nietzsche",
+  "editora": "Editora Vozes",
+  "descricao": "",
+  "categorias": [
+   "Livros/Assuntos/Filosofia",
+   "Livros/Assuntos",
+   "Livros",
+   "Autores",
+   "Autores/Nietzsche",
+   "Selos",
+   "Selos/Vozes",
+   "Coleções",
+   "Coleções/Pensamento Humano"
+  ],
+  "imagem": "https://livrariavozes.vteximg.com.br/arquivos/ids/248215/https---vozescentral.dyndns.org-8011-central-dotnet-ImagemProdutoSite-9788532676955.jpg.jpg?v=639325050762400000",
+  "data_lancamento": "2027-01-13",
+  "fonte": "Vozes",
+  "areas": [
+   "Filosofia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://editoraunesp.com.br/catalogo/9786557112724,filosofia-no-brasil",
+  "titulo": "Filosofia no Brasil",
+  "autores": "",
+  "editora": "Editora Unesp",
+  "descricao": "Legados e perspectivas - Ensaios metafilosóficos",
+  "categorias": [],
+  "imagem": "http://editoraunesp.com.br/catalogo/9786557112724,filosofia-no-brasil/capa",
+  "data_lancamento": null,
+  "fonte": "Editora Unesp",
+  "areas": [
+   "Filosofia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.loyola.com.br/produto/a-experiencia-mistica-de-deus-segundo-henri-bergson-e-pietro-ubaldi-8652",
+  "titulo": "A experiência mística de Deus segundo Henri Bergson e Pietro Ubaldi",
+  "autores": "",
+  "editora": "Loyola",
+  "descricao": "Compre A experiência mística de Deus segundo Henri Bergson e Pietro Ubaldi no boleto ou em até 10x no cartão de crédito.",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Loyola (filosofia e humanidades)",
+  "areas": [
+   "Filosofia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.loyola.com.br/produto/fe-e-razao-8653",
+  "titulo": "Fé e razão",
+  "autores": "",
+  "editora": "Loyola",
+  "descricao": "Compre Fé e razão no boleto ou em até 10x no cartão de crédito.",
+  "categorias": [],
+  "imagem": "",
+  "data_lancamento": null,
+  "fonte": "Loyola (filosofia e humanidades)",
+  "areas": [
+   "Filosofia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://editora.fgv.br/produto/adelcia-pires-memorias-de-uma-cabo-verdiana-4091",
+  "titulo": "Adélcia Pires: memórias de uma cabo-verdiana",
+  "autores": "",
+  "editora": "Editora FGV",
+  "descricao": "Este livro acompanha a trajetória de vida de Adélcia Pires desde sua infância e juventude em Cabo Verde e Guiné-Bissau, ainda sob domínio colonial, até seu atual envolvimento com um importante projeto social, a Fundação Infância Feliz. Nesse caminho, acompanhamos sua formação em educação física e como paraquedista; seu despertar político e o enfrentamento ao racismo durante sua estada em Portugal no início dos anos 1970; sua atuação na luta anticolonial e sua experiência como segunda-dama e, depois, primeira-dama de Cabo Verde. Uma leitura importante para todas as pessoas que se interessam…",
+  "categorias": [],
+  "imagem": "https://checkout-editora.fgv.br/resizer/view/1080/1080/false/true/4816.jpg",
+  "data_lancamento": null,
+  "fonte": "Editora FGV",
+  "areas": [
+   "Sociologia",
+   "História"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://fpabramo.org.br/livro/feminismo-e-democracia-a-extrema-direita-e-o-odio-as-mulheres/",
+  "titulo": "Feminismo e democracia: A extrema direita e o ódio às mulheres",
+  "autores": "",
+  "editora": "Fundação Perseu Abramo",
+  "descricao": "",
+  "categorias": [],
+  "imagem": "https://fpabramo.org.br/wp-content/uploads/2026/12/Feminismo-e-democracia_capa.webp",
+  "data_lancamento": null,
+  "fonte": "Fundação Perseu Abramo",
+  "areas": [
+   "Política",
+   "Sociologia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://fpabramo.org.br/livro/ensaios-sobre-politica-economica/",
+  "titulo": "Ensaios sobre Política Econômica",
+  "autores": "",
+  "editora": "Fundação Perseu Abramo",
+  "descricao": "Reflexões sobre o futuro e experiências passadas",
+  "categorias": [],
+  "imagem": "https://fpabramo.org.br/wp-content/uploads/2026/12/ensaiospoliticaeconomica_capa.webp",
+  "data_lancamento": null,
+  "fonte": "Fundação Perseu Abramo",
+  "areas": [
+   "Política",
+   "Economia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/revisao-final-tjsp-escrevente-tecnico-judiciario-dicas-ponto-a-ponto-do-edital-2027-correia-bortoleto",
+  "titulo": "Revisão Final - TJ-SP - Escrevente Técnico Judiciário - Dicas Ponto a Ponto do Edital (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Revisão Final - TJ-SP - Escrevente Técnico Judiciário - Dicas Ponto a Ponto do Edital (2027), Revisão direcionada pelo edital, com dicas, esquemas e os principais pontos cobrados nas provas do TJ-SP., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS6144-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/administracao-financeira-e-orcamentaria-na-medida-certa-2027-leles",
+  "titulo": "Administração Financeira E Orçamentária Na Medida Certa (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Administração Financeira E Orçamentária Na Medida Certa (2027), Feito na medida certa., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS6061-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Economia"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/informatica-para-tecnico-e-analista-2027-rolim",
+  "titulo": "Informática - para Técnico e Analista (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Informática - para Técnico e Analista (2027), Preparação objetiva em Informática para concursos de Técnico e Analista., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS6190-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.editorajuspodivm.com.br/administracao-publica-2027-pereira",
+  "titulo": "Administração Pública (2027)",
+  "autores": "",
+  "editora": "JusPodivm",
+  "descricao": "Administração Pública (2027), O papel da modernização do Estado na oferta de serviços públicos de qualidade., EDITORA JUSPODIVM",
+  "categorias": [],
+  "imagem": "https://www.editorajuspodivm.com.br/media/catalog/product/J/U/JUS6176-LADO.png?type=image",
+  "data_lancamento": null,
+  "fonte": "JusPodivm",
+  "areas": [
+   "Política"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://negocios.forumconhecimento.com.br/produto/reforma-administrativa-153411",
+  "titulo": "REFORMA ADMINISTRATIVA",
+  "autores": "",
+  "editora": "Fórum",
+  "descricao": "A capacidade do Estado de concretizar direitos, implementar políticas públicas e atender às necessidades da população depende, em grande medida, da qualidade de sua Administração Pública. Por essa razão, a reforma administrativa não pode ser reduzida à reorganização de estruturas, à revisão de carreiras ou à contenção de despesas. Trata-se de uma agenda mais abrangente de transformação institucional, voltada à construção de um Estado capaz de atuar com eficiência, responsabilidade e justiça.“Reforma Administrativa: por um Estado eficiente, digital e justo” reúne estudos de especialistas de…",
+  "categorias": [],
+  "imagem": "https://editoraforum.fbitsstatic.net/img/p/reforma-administrativa-153411/340329-1.jpg?w=545&h=800&v=202612090935",
+  "data_lancamento": null,
+  "fonte": "Fórum",
+  "areas": [
+   "Política",
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
+  "url": "https://www.grupogen.com.br/livro-temas-de-direitos-humanos-14-edicao-2027-flavia-piovesan-saraiva-jur-9786551773570",
+  "titulo": "Temas de Direitos Humanos - 14ª Edição 2027",
+  "autores": "",
+  "editora": "Grupo GEN",
+  "descricao": "Esta obra faz estudo abrangente dos direitos humanos no Brasil e no mundo, com análise de tremas como sistema internacional de proteção, igualdade, combate à discriminação, direitos das mulheres, refugiados e pessoas com deficiência.",
+  "categorias": [],
+  "imagem": "https://www.grupogen.com.br/media/catalog/product/9/7/9786551773570.76.png?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=&canvas=:",
+  "data_lancamento": null,
+  "fonte": "Grupo GEN (Forense, Atlas, Método e outros)",
+  "areas": [
+   "Direito"
+  ],
+  "teoria": true,
+  "classificado_por": "palavras-chave",
+  "visto_em": "2026-12-11",
+  "enviado_em": null
+ },
+ {
   "url": "https://zagodoni.com.br/produto/intervencao-psicanalitica-na-escola-disponivel-nas-lojas-virtuais/",
   "titulo": "Intervenção Psicanalítica na ESCOLA [*Disponível nas lojas virtuais]",
   "autores": "",
