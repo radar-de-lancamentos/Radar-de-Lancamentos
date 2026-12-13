@@ -4,7 +4,7 @@
    "falhas_seguidas": 0,
    "ultima_ok": "2026-12-12",
    "ultimo_erro": "",
-   "conhecidos": 798
+   "conhecidos": 799
   },
   "Companhia das Letras (inclui Zahar e demais selos)": {
    "falhas_seguidas": 0,
@@ -274,7 +274,7 @@
    "falhas_seguidas": 0,
    "ultima_ok": "2026-12-12",
    "ultimo_erro": "",
-   "conhecidos": 137
+   "conhecidos": 138
   },
   "Tinta-da-China Brasil": {
    "falhas_seguidas": 0,
@@ -361,5 +361,5 @@
    "conhecidos": 104
   }
  },
- "ultima_execucao": "2026-12-12T01:21-03:00"
+ "ultima_execucao": "2026-12-13T00:02-03:00"
 }
