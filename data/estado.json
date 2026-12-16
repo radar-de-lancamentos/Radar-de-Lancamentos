@@ -10,7 +10,7 @@
    "falhas_seguidas": 0,
    "ultima_ok": "2026-12-16",
    "ultimo_erro": "",
-   "conhecidos": 172
+   "conhecidos": 175
   },
   "Vozes": {
    "falhas_seguidas": 0,
@@ -40,7 +40,7 @@
    "falhas_seguidas": 0,
    "ultima_ok": "2026-12-16",
    "ultimo_erro": "",
-   "conhecidos": 631
+   "conhecidos": 635
   },
   "Autêntica": {
    "falhas_seguidas": 0,
@@ -172,13 +172,13 @@
    "falhas_seguidas": 0,
    "ultima_ok": "2026-12-16",
    "ultimo_erro": "",
-   "conhecidos": 350
+   "conhecidos": 354
   },
   "Loyola (filosofia e humanidades)": {
    "falhas_seguidas": 0,
    "ultima_ok": "2026-12-16",
    "ultimo_erro": "",
-   "conhecidos": 437
+   "conhecidos": 438
   },
   "WMF Martins Fontes": {
    "falhas_seguidas": 0,
@@ -196,7 +196,7 @@
    "falhas_seguidas": 0,
    "ultima_ok": "2026-12-16",
    "ultimo_erro": "",
-   "conhecidos": 2144
+   "conhecidos": 2147
   },
   "EdUFSCar": {
    "falhas_seguidas": 0,
@@ -208,7 +208,7 @@
    "falhas_seguidas": 0,
    "ultimo_erro": "",
    "ultima_ok": "2026-12-16",
-   "conhecidos": 51
+   "conhecidos": 52
   },
   "Jandaíra": {
    "falhas_seguidas": 0,
@@ -226,7 +226,7 @@
    "falhas_seguidas": 0,
    "ultima_ok": "2026-12-16",
    "ultimo_erro": "",
-   "conhecidos": 1520
+   "conhecidos": 1535
   },
   "Editora FGV": {
    "falhas_seguidas": 0,
@@ -262,7 +262,7 @@
    "falhas_seguidas": 0,
    "ultima_ok": "2026-12-16",
    "ultimo_erro": "",
-   "conhecidos": 110
+   "conhecidos": 116
   },
   "Editora UFRJ": {
    "falhas_seguidas": 0,
@@ -361,5 +361,5 @@
    "conhecidos": 104
   }
  },
- "ultima_execucao": "2026-12-16T02:06-03:00"
+ "ultima_execucao": "2026-12-16T17:23-03:00"
 }
